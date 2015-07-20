@@ -5,4 +5,4 @@
 - Release tags are named `<upstream-version>/libde265-<version>`.
 
 ## Windows release
-To create the Windows installer of a release, checkout the release tag `<upstream-version>/libde265-<version>` and run `vagrant up` in the checkout. The installer will be created in `build_result/<current-timestamp>`.
+To create the Windows installer of a release, checkout the release tag `<upstream-version>/libde265-<version>` and run `vagrant up` in the checkout. If this is the first time you create the installer, you need to create the `Vagrantfile` by calling `./bootstrap.sh` first. The installer will be created in `build_result/<current-timestamp>`.
