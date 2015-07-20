@@ -1,7 +1,7 @@
 ## Repository layout
 - `master` is a fork of the upstream `master` and regularly merged.
 - `libde265_integration` contains all changes required to integrate libde265. The branch is regularly rebased to the next upstream release tags.
-- `libde265-release-<version>` are branched off from the upstream release tags and `libde265_integration` is merged into these release branches.
+- `libde265-release-<maj>.<min>` are branched off from the upstream release tags and `libde265_integration` is merged into these release branches. This will be the base for all releases `<maj>.<min>.<rev>`. Fixes will be cherry-picked from `libde265_integration`.
 - Release tags are named `<upstream-version>/libde265-<version>`.
 
 ## Windows release
